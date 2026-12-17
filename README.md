@@ -12,16 +12,13 @@ This guide defines the visual language principles that shape a clear and consist
 - [Illustrations](#04-illustrations)
 - [Headshots](#headshots)
 
+<br>
+
 # 01 Logo Usage
 
-## Downloads
-
-- **Primary logo:** Black [PNG](Superstate%20logos%20and%20icons/superstate-primary-logo-black.png?raw=true); White [SVG](Superstate%20logos%20and%20icons/superstate-primary-logo-white.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-primary-logo-white.png?raw=true)
-- **Logotype:** Black [SVG](Superstate%20logos%20and%20icons/superstate-logotype-black.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-logotype-black.png?raw=true); White [SVG](Superstate%20logos%20and%20icons/superstate-logotype-white.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-logotype-white.png?raw=true)
-- **Icon:** Black [SVG](Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true); White [SVG](Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true)
-- **Circle icon:** Black [SVG](Superstate%20logos%20and%20icons/superstate-circle-icon-black.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-circle-icon-black.png?raw=true)
-
 The Superstate logo represents a blockchain link and rotated S combined into one symbol. The logotype and icon can be used separately. If a composition is very busy or small, just our icon is preferred.
+
+<br>
 
 ## Primary Logo
 
@@ -29,7 +26,9 @@ Where there is room to use our full logo, we use it. The primary logo is availab
 
 <img src="readme/primary-logo.svg" alt="White Superstate primary logo centered on a black background" width="1030">
 
-<sub>Black: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.png?raw=true">PNG</a></sub>
+Black: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.png?raw=true">PNG</a>
+
+<br>
 
 ## Clearspace
 
@@ -37,13 +36,17 @@ Clearspace is equal to the height of the S icon around all sides of our primary 
 
 <img src="readme/clearspace.png" alt="Clearspace equal to the height of the S icon on all sides of the primary logo" width="1030">
 
+<br>
+
 ## Logotype
 
 You may choose to use our Superstate logotype on its own, especially if our icon is present nearby in the same layout.
 
 <img src="readme/logotype.svg" alt="White Superstate logotype centered on a black background" width="1030">
 
-<sub>Black: <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.png?raw=true">PNG</a></sub>
+Black: <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.png?raw=true">PNG</a>
+
+<br>
 
 ## Icon
 
@@ -51,7 +54,11 @@ You may also choose to use our Superstate icon on its own, especially if the com
 
 <img src="readme/icon.svg" alt="White Superstate icon centered on a black background" width="1030">
 
-<sub>Black: <a href="Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true">PNG</a></sub>
+Black: <a href="Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true">PNG</a>
+
+Circle icon (black): <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-black.png?raw=true">PNG</a>
+
+<br>
 
 ## Partnerships
 
@@ -59,17 +66,25 @@ All external marketing materials (including copy, graphics, and design assets) m
 
 We use a medium blue x between two logos, or use two side by side grid segments. When possible, the baselines of the logos are aligned and they are optically adjusted to be equivalent in size.
 
+<br>
+
 ### Aave Horizon
 
 [![Aave Horizon](readme/partner-aave-horizon-preview.jpg)](readme/partner-aave-horizon.jpg)
+
+<br>
 
 ### Kamino
 
 [![Kamino](readme/partner-kamino-preview.jpg)](readme/partner-kamino.jpg)
 
+<br>
+
 # 02 Color Palette
 
 Together, these colors create an ownable brand palette, based on a black and white foundation. Gold or blue can be used sparingly as accents when needed for emphasis.
+
+<br>
 
 ## Primary Palette (Greyscale)
 
@@ -79,6 +94,8 @@ Together, these colors create an ownable brand palette, based on a black and whi
 <img src="readme/swatches/light-grey.svg" alt="Light Grey swatch" width="64" height="38"> &nbsp; Light Grey — #F3F1EE<br>
 <img src="readme/swatches/white.svg" alt="White swatch" width="64" height="38"> &nbsp; White — #FFFFFF
 </p>
+
+<br>
 
 ## Secondary Palette
 
@@ -92,6 +109,8 @@ Together, these colors create an ownable brand palette, based on a black and whi
 <img src="readme/swatches/pale-gold.svg" alt="Pale Gold swatch" width="64" height="38"> &nbsp; Pale Gold — #FFFAF1
 </p>
 
+<br>
+
 ### Blue
 
 <p>
@@ -101,6 +120,8 @@ Together, these colors create an ownable brand palette, based on a black and whi
 <img src="readme/swatches/light-blue.svg" alt="Light Blue swatch" width="64" height="38"> &nbsp; Light Blue — #DFECFD<br>
 <img src="readme/swatches/pale-blue.svg" alt="Pale Blue swatch" width="64" height="38"> &nbsp; Pale Blue — #EBF4FF
 </p>
+
+<br>
 
 ### Green
 
@@ -112,6 +133,8 @@ Together, these colors create an ownable brand palette, based on a black and whi
 <img src="readme/swatches/pale-green.svg" alt="Pale Green swatch" width="64" height="38"> &nbsp; Pale Green — #F4F9F2
 </p>
 
+<br>
+
 ### Purple
 
 <p>
@@ -121,6 +144,8 @@ Together, these colors create an ownable brand palette, based on a black and whi
 <img src="readme/swatches/light-purple.svg" alt="Light Purple swatch" width="64" height="38"> &nbsp; Light Purple — #E5E5E5<br>
 <img src="readme/swatches/pale-purple.svg" alt="Pale Purple swatch" width="64" height="38"> &nbsp; Pale Purple — #E5E5E5
 </p>
+
+<br>
 
 ### Grey
 
@@ -132,6 +157,8 @@ Together, these colors create an ownable brand palette, based on a black and whi
 <img src="readme/swatches/pale-grey.svg" alt="Pale Grey swatch" width="64" height="38"> &nbsp; Pale Grey — #FAFAF9
 </p>
 
+<br>
+
 # 03 Typography
 
 Söhne is a sans serif typeface designed by Klim type foundry. Our fallback typeface for Google Docs is Inter. For bold instances, use the “Kraftig” weight.
@@ -139,6 +166,8 @@ Söhne is a sans serif typeface designed by Klim type foundry. Our fallback type
 **Primary Typeface:** Söhne Buch
 
 **Secondary Typeface:** Söhne Mono
+
+<br>
 
 ## Sizing
 
@@ -153,39 +182,53 @@ Here is an example type scale we use on our site to give an approximate sizing f
 - **Mono Large Stat:** 40 pt · 110% line height · 0% tracking
 - **Mono Quote:** 24 pt · 120% line height · 0% tracking
 
+<br>
+
 # 04 Illustrations
 
 Our signature illustration style communicates financial concepts through repetition and layering with rich texture and a deep palette.
+
+<br>
 
 ## Reshaping Capital Markets Illustration
 
 [![Reshaping Capital Markets](readme/reshaping-capital-markets-preview.jpg)](readme/reshaping-capital-markets.jpg)
 
+<br>
+
 ## FundOS Illustration
 
 [![FundOS](readme/fundos-preview.jpg)](readme/fundos.jpg)
+
+<br>
 
 ## Bar Chart Illustration
 
 [![Bar Chart](readme/bar-chart-preview.jpg)](readme/bar-chart.jpg)
 
+<br>
+
 ## Integrations Illustration
 
 [![Integrations](readme/integrations-preview.jpg)](readme/integrations.jpg)
+
+<br>
 
 # Headshots
 
 ## Robert Leshner
 
-<sub><a href="Superstate%20headshots/Robert_Leshner.jpg?raw=true">JPG</a></sub>
+<img src="Superstate%20headshots/Robert_Leshner.jpg" alt="Robert Leshner" width="400">
 
-<img src="Superstate%20headshots/Robert_Leshner.jpg" alt="Robert Leshner" width="880">
+<a href="Superstate%20headshots/Robert_Leshner.jpg?raw=true">JPG</a>
+
+<br>
 
 ## Jim Hiltner
 
-<sub><a href="Superstate%20headshots/Jim_Hiltner.jpg?raw=true">JPG</a></sub>
+<img src="Superstate%20headshots/Jim_Hiltner.jpg" alt="Jim Hiltner" width="400">
 
-<img src="Superstate%20headshots/Jim_Hiltner.jpg" alt="Jim Hiltner" width="880">
+<a href="Superstate%20headshots/Jim_Hiltner.jpg?raw=true">JPG</a>
 
 ---
 
