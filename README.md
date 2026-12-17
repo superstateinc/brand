@@ -4,7 +4,7 @@ This guide defines the visual language principles that shape a clear and consist
 
 **[Download all assets (ZIP)](https://github.com/superstateinc/brand/archive/refs/heads/main.zip)**
 
-## Contents
+### Contents
 
 - [Logo Usage](#01-logo-usage)
 - [Color Palette](#02-color-palette)
@@ -12,161 +12,180 @@ This guide defines the visual language principles that shape a clear and consist
 - [Illustrations](#04-illustrations)
 - [Headshots](#headshots)
 
-<br>
+# 01 Logo Usage
 
-## 01 Logo Usage
+## Downloads
 
-### Downloads
-
-| Asset | Black | White |
-| :--- | :--- | :--- |
-| Primary logo | [PNG](Superstate%20logos%20and%20icons/superstate-primary-logo-black.png?raw=true) | [SVG](Superstate%20logos%20and%20icons/superstate-primary-logo-white.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-primary-logo-white.png?raw=true) |
-| Logotype | [SVG](Superstate%20logos%20and%20icons/superstate-logotype-black.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-logotype-black.png?raw=true) | [SVG](Superstate%20logos%20and%20icons/superstate-logotype-white.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-logotype-white.png?raw=true) |
-| Icon | [SVG](Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true) | [SVG](Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true) |
-| Circle icon | [SVG](Superstate%20logos%20and%20icons/superstate-circle-icon-black.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-circle-icon-black.png?raw=true) | — |
+- **Primary logo:** Black [PNG](Superstate%20logos%20and%20icons/superstate-primary-logo-black.png?raw=true); White [SVG](Superstate%20logos%20and%20icons/superstate-primary-logo-white.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-primary-logo-white.png?raw=true)
+- **Logotype:** Black [SVG](Superstate%20logos%20and%20icons/superstate-logotype-black.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-logotype-black.png?raw=true); White [SVG](Superstate%20logos%20and%20icons/superstate-logotype-white.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-logotype-white.png?raw=true)
+- **Icon:** Black [SVG](Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true); White [SVG](Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true)
+- **Circle icon:** Black [SVG](Superstate%20logos%20and%20icons/superstate-circle-icon-black.svg?raw=true) · [PNG](Superstate%20logos%20and%20icons/superstate-circle-icon-black.png?raw=true)
 
 The Superstate logo represents a blockchain link and rotated S combined into one symbol. The logotype and icon can be used separately. If a composition is very busy or small, just our icon is preferred.
 
-<br>
-
-### Primary Logo
+## Primary Logo
 
 Where there is room to use our full logo, we use it. The primary logo is available in both white and black. Do not make the icon a different color than the logotype.
 
-<img src="readme/primary-logo.svg" alt="White Superstate primary logo centered on a black background" width="600">
+<img src="readme/primary-logo.svg" alt="White Superstate primary logo centered on a black background" width="1030">
 
 <sub>Black: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.png?raw=true">PNG</a></sub>
 
-<br>
-
-### Clearspace
+## Clearspace
 
 Clearspace is equal to the height of the S icon around all sides of our primary logo.
 
-<img src="readme/clearspace.png" alt="Clearspace equal to the height of the S icon on all sides of the primary logo" width="600">
+<img src="readme/clearspace.png" alt="Clearspace equal to the height of the S icon on all sides of the primary logo" width="1030">
 
-<br>
-
-### Logotype
+## Logotype
 
 You may choose to use our Superstate logotype on its own, especially if our icon is present nearby in the same layout.
 
-<img src="readme/logotype.svg" alt="White Superstate logotype centered on a black background" width="600">
+<img src="readme/logotype.svg" alt="White Superstate logotype centered on a black background" width="1030">
 
 <sub>Black: <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.png?raw=true">PNG</a></sub>
 
-<br>
-
-### Icon
+## Icon
 
 You may also choose to use our Superstate icon on its own, especially if the composition is busy or too small to carry our full logo.
 
-<img src="readme/icon.svg" alt="White Superstate icon centered on a black background" width="600">
+<img src="readme/icon.svg" alt="White Superstate icon centered on a black background" width="1030">
 
 <sub>Black: <a href="Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true">PNG</a></sub>
 
-<br>
-
-### Partnerships
+## Partnerships
 
 All external marketing materials (including copy, graphics, and design assets) must be reviewed and approved by Superstate’s Marketing team before public use. Please coordinate with your Superstate point of contact to facilitate this process.
 
 We use a medium blue x between two logos, or use two side by side grid segments. When possible, the baselines of the logos are aligned and they are optically adjusted to be equivalent in size.
 
-<table>
-<tr><th width="50%">Aave Horizon</th><th width="50%">Kamino</th></tr>
-<tr><td width="50%" valign="top"><a href="readme/partner-aave-horizon.jpg"><img src="readme/partner-aave-horizon-preview.jpg" alt="Aave Horizon" width="420"></a></td><td width="50%" valign="top"><a href="readme/partner-kamino.jpg"><img src="readme/partner-kamino-preview.jpg" alt="Kamino" width="420"></a></td></tr>
-</table>
+### Aave Horizon
 
-<br>
+[![Aave Horizon](readme/partner-aave-horizon-preview.jpg)](readme/partner-aave-horizon.jpg)
 
-## 02 Color Palette
+### Kamino
+
+[![Kamino](readme/partner-kamino-preview.jpg)](readme/partner-kamino.jpg)
+
+# 02 Color Palette
 
 Together, these colors create an ownable brand palette, based on a black and white foundation. Gold or blue can be used sparingly as accents when needed for emphasis.
 
-### Primary Palette (Greyscale)
+## Primary Palette (Greyscale)
 
-| Dark Black | Soft Black | Light Grey | White |
-| :--- | :--- | :--- | :--- |
-| ![Dark Black swatch](readme/swatches/dark-black.svg) | ![Soft Black swatch](readme/swatches/soft-black.svg) | ![Light Grey swatch](readme/swatches/light-grey.svg) | ![White swatch](readme/swatches/white.svg) |
-| `#000000` | `#1F1F1F` | `#F3F1EE` | `#FFFFFF` |
+<p>
+<img src="readme/swatches/dark-black.svg" alt="Dark Black swatch" width="64" height="38"> &nbsp; Dark Black — #000000<br>
+<img src="readme/swatches/soft-black.svg" alt="Soft Black swatch" width="64" height="38"> &nbsp; Soft Black — #1F1F1F<br>
+<img src="readme/swatches/light-grey.svg" alt="Light Grey swatch" width="64" height="38"> &nbsp; Light Grey — #F3F1EE<br>
+<img src="readme/swatches/white.svg" alt="White swatch" width="64" height="38"> &nbsp; White — #FFFFFF
+</p>
 
-<br>
+## Secondary Palette
 
-### Secondary Palette
+### Gold
 
-| Very Dark Gold | Dark Gold | Medium Gold | Light Gold | Pale Gold |
-| :--- | :--- | :--- | :--- | :--- |
-| ![Very Dark Gold swatch](readme/swatches/very-dark-gold.svg) | ![Dark Gold swatch](readme/swatches/dark-gold.svg) | ![Medium Gold swatch](readme/swatches/medium-gold.svg) | ![Light Gold swatch](readme/swatches/light-gold.svg) | ![Pale Gold swatch](readme/swatches/pale-gold.svg) |
-| `#484238` | `#6D5E46` | `#C2AA84` | `#F5ECDA` | `#FFFAF1` |
+<p>
+<img src="readme/swatches/very-dark-gold.svg" alt="Very Dark Gold swatch" width="64" height="38"> &nbsp; Very Dark Gold — #484238<br>
+<img src="readme/swatches/dark-gold.svg" alt="Dark Gold swatch" width="64" height="38"> &nbsp; Dark Gold — #6D5E46<br>
+<img src="readme/swatches/medium-gold.svg" alt="Medium Gold swatch" width="64" height="38"> &nbsp; Medium Gold — #C2AA84<br>
+<img src="readme/swatches/light-gold.svg" alt="Light Gold swatch" width="64" height="38"> &nbsp; Light Gold — #F5ECDA<br>
+<img src="readme/swatches/pale-gold.svg" alt="Pale Gold swatch" width="64" height="38"> &nbsp; Pale Gold — #FFFAF1
+</p>
 
-| Very Dark Blue | Dark Blue | Medium Blue | Light Blue | Pale Blue |
-| :--- | :--- | :--- | :--- | :--- |
-| ![Very Dark Blue swatch](readme/swatches/very-dark-blue.svg) | ![Dark Blue swatch](readme/swatches/dark-blue.svg) | ![Medium Blue swatch](readme/swatches/medium-blue.svg) | ![Light Blue swatch](readme/swatches/light-blue.svg) | ![Pale Blue swatch](readme/swatches/pale-blue.svg) |
-| `#272D32` | `#263D4C` | `#8392A9` | `#DFECFD` | `#EBF4FF` |
+### Blue
 
-| Very Dark Green | Dark Green | Medium Green | Light Green | Pale Green |
-| :--- | :--- | :--- | :--- | :--- |
-| ![Very Dark Green swatch](readme/swatches/very-dark-green.svg) | ![Dark Green swatch](readme/swatches/dark-green.svg) | ![Medium Green swatch](readme/swatches/medium-green.svg) | ![Light Green swatch](readme/swatches/light-green.svg) | ![Pale Green swatch](readme/swatches/pale-green.svg) |
-| `#282D24` | `#4F5A48` | `#A8BA9F` | `#DDE7D2` | `#F4F9F2` |
+<p>
+<img src="readme/swatches/very-dark-blue.svg" alt="Very Dark Blue swatch" width="64" height="38"> &nbsp; Very Dark Blue — #272D32<br>
+<img src="readme/swatches/dark-blue.svg" alt="Dark Blue swatch" width="64" height="38"> &nbsp; Dark Blue — #263D4C<br>
+<img src="readme/swatches/medium-blue.svg" alt="Medium Blue swatch" width="64" height="38"> &nbsp; Medium Blue — #8392A9<br>
+<img src="readme/swatches/light-blue.svg" alt="Light Blue swatch" width="64" height="38"> &nbsp; Light Blue — #DFECFD<br>
+<img src="readme/swatches/pale-blue.svg" alt="Pale Blue swatch" width="64" height="38"> &nbsp; Pale Blue — #EBF4FF
+</p>
 
-| Very Dark Purple | Dark Purple | Medium Purple | Light Purple | Pale Purple |
-| :--- | :--- | :--- | :--- | :--- |
-| ![Very Dark Purple swatch](readme/swatches/very-dark-purple.svg) | ![Dark Purple swatch](readme/swatches/dark-purple.svg) | ![Medium Purple swatch](readme/swatches/medium-purple.svg) | ![Light Purple swatch](readme/swatches/light-purple.svg) | ![Pale Purple swatch](readme/swatches/pale-purple.svg) |
-| `#272733` | `#404053` | `#707087` | `#E5E5E5` | `#E5E5E5` |
+### Green
 
-| Very Dark Grey | Dark Grey | Medium Grey | Light Grey | Pale Grey |
-| :--- | :--- | :--- | :--- | :--- |
-| ![Very Dark Grey swatch](readme/swatches/very-dark-grey.svg) | ![Dark Grey swatch](readme/swatches/dark-grey.svg) | ![Medium Grey swatch](readme/swatches/medium-grey.svg) | ![Light Grey swatch](readme/swatches/light-grey.svg) | ![Pale Grey swatch](readme/swatches/pale-grey.svg) |
-| `#4F4F4F` | `#8A8A8A` | `#D7D7D7` | `#F3F1EE` | `#FAFAF9` |
+<p>
+<img src="readme/swatches/very-dark-green.svg" alt="Very Dark Green swatch" width="64" height="38"> &nbsp; Very Dark Green — #282D24<br>
+<img src="readme/swatches/dark-green.svg" alt="Dark Green swatch" width="64" height="38"> &nbsp; Dark Green — #4F5A48<br>
+<img src="readme/swatches/medium-green.svg" alt="Medium Green swatch" width="64" height="38"> &nbsp; Medium Green — #A8BA9F<br>
+<img src="readme/swatches/light-green.svg" alt="Light Green swatch" width="64" height="38"> &nbsp; Light Green — #DDE7D2<br>
+<img src="readme/swatches/pale-green.svg" alt="Pale Green swatch" width="64" height="38"> &nbsp; Pale Green — #F4F9F2
+</p>
 
-<br>
+### Purple
 
-## 03 Typography
+<p>
+<img src="readme/swatches/very-dark-purple.svg" alt="Very Dark Purple swatch" width="64" height="38"> &nbsp; Very Dark Purple — #272733<br>
+<img src="readme/swatches/dark-purple.svg" alt="Dark Purple swatch" width="64" height="38"> &nbsp; Dark Purple — #404053<br>
+<img src="readme/swatches/medium-purple.svg" alt="Medium Purple swatch" width="64" height="38"> &nbsp; Medium Purple — #707087<br>
+<img src="readme/swatches/light-purple.svg" alt="Light Purple swatch" width="64" height="38"> &nbsp; Light Purple — #E5E5E5<br>
+<img src="readme/swatches/pale-purple.svg" alt="Pale Purple swatch" width="64" height="38"> &nbsp; Pale Purple — #E5E5E5
+</p>
+
+### Grey
+
+<p>
+<img src="readme/swatches/very-dark-grey.svg" alt="Very Dark Grey swatch" width="64" height="38"> &nbsp; Very Dark Grey — #4F4F4F<br>
+<img src="readme/swatches/dark-grey.svg" alt="Dark Grey swatch" width="64" height="38"> &nbsp; Dark Grey — #8A8A8A<br>
+<img src="readme/swatches/medium-grey.svg" alt="Medium Grey swatch" width="64" height="38"> &nbsp; Medium Grey — #D7D7D7<br>
+<img src="readme/swatches/light-grey.svg" alt="Light Grey swatch" width="64" height="38"> &nbsp; Light Grey — #F3F1EE<br>
+<img src="readme/swatches/pale-grey.svg" alt="Pale Grey swatch" width="64" height="38"> &nbsp; Pale Grey — #FAFAF9
+</p>
+
+# 03 Typography
 
 Söhne is a sans serif typeface designed by Klim type foundry. Our fallback typeface for Google Docs is Inter. For bold instances, use the “Kraftig” weight.
 
-| Primary Typeface | Secondary Typeface |
-| :--- | :--- |
-| Söhne Buch | Söhne Mono |
+**Primary Typeface:** Söhne Buch
 
-<br>
+**Secondary Typeface:** Söhne Mono
 
-### Sizing
+## Sizing
 
 Here is an example type scale we use on our site to give an approximate sizing for other applications.
 
-| Style | Type Size | Line Height | Tracking |
-| :--- | :--- | :--- | :--- |
-| H1 | 60 pt | 110% | 0% |
-| H2 | 40 pt | 120% | 0% |
-| H3 | 30 pt | 120% | 0% |
-| H4 | 24 pt | 120% | 0% |
-| H5 | 20 pt | 130% | 0% |
-| Body Copy | 16 pt | 140% | 0% |
-| Mono Large Stat | 40 pt | 110% | 0% |
-| Mono Quote | 24 pt | 120% | 0% |
+- **H1:** 60 pt · 110% line height · 0% tracking
+- **H2:** 40 pt · 120% line height · 0% tracking
+- **H3:** 30 pt · 120% line height · 0% tracking
+- **H4:** 24 pt · 120% line height · 0% tracking
+- **H5:** 20 pt · 130% line height · 0% tracking
+- **Body Copy:** 16 pt · 140% line height · 0% tracking
+- **Mono Large Stat:** 40 pt · 110% line height · 0% tracking
+- **Mono Quote:** 24 pt · 120% line height · 0% tracking
 
-<br>
-
-## 04 Illustrations
+# 04 Illustrations
 
 Our signature illustration style communicates financial concepts through repetition and layering with rich texture and a deep palette.
 
-<table>
-<tr><th width="50%">Reshaping Capital Markets Illustration</th><th width="50%">FundOS Illustration</th></tr>
-<tr><td width="50%" valign="top"><a href="readme/reshaping-capital-markets.jpg"><img src="readme/reshaping-capital-markets-preview.jpg" alt="Reshaping Capital Markets" width="420"></a></td><td width="50%" valign="top"><a href="readme/fundos.jpg"><img src="readme/fundos-preview.jpg" alt="FundOS" width="420"></a></td></tr>
-<tr><th width="50%">Bar Chart Illustration</th><th width="50%">Integrations Illustration</th></tr>
-<tr><td width="50%" valign="top"><a href="readme/bar-chart.jpg"><img src="readme/bar-chart-preview.jpg" alt="Bar Chart" width="420"></a></td><td width="50%" valign="top"><a href="readme/integrations.jpg"><img src="readme/integrations-preview.jpg" alt="Integrations" width="420"></a></td></tr>
-</table>
+## Reshaping Capital Markets Illustration
 
-<br>
+[![Reshaping Capital Markets](readme/reshaping-capital-markets-preview.jpg)](readme/reshaping-capital-markets.jpg)
 
-## Headshots
+## FundOS Illustration
 
-| Robert Leshner<br><sub><a href="Superstate%20headshots/Robert_Leshner.jpg?raw=true">JPG</a></sub> | Jim Hiltner<br><sub><a href="Superstate%20headshots/Jim_Hiltner.jpg?raw=true">JPG</a></sub> |
-| :--- | :--- |
-| ![Robert Leshner](Superstate%20headshots/Robert_Leshner.jpg) | ![Jim Hiltner](Superstate%20headshots/Jim_Hiltner.jpg) |
+[![FundOS](readme/fundos-preview.jpg)](readme/fundos.jpg)
+
+## Bar Chart Illustration
+
+[![Bar Chart](readme/bar-chart-preview.jpg)](readme/bar-chart.jpg)
+
+## Integrations Illustration
+
+[![Integrations](readme/integrations-preview.jpg)](readme/integrations.jpg)
+
+# Headshots
+
+## Robert Leshner
+
+<sub><a href="Superstate%20headshots/Robert_Leshner.jpg?raw=true">JPG</a></sub>
+
+<img src="Superstate%20headshots/Robert_Leshner.jpg" alt="Robert Leshner" width="880">
+
+## Jim Hiltner
+
+<sub><a href="Superstate%20headshots/Jim_Hiltner.jpg?raw=true">JPG</a></sub>
+
+<img src="Superstate%20headshots/Jim_Hiltner.jpg" alt="Jim Hiltner" width="880">
 
 ---
 
