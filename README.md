@@ -2,7 +2,7 @@
 
 This guide defines the visual language principles that shape a clear and consistent brand experience for Superstate. Here, we lay out the essential design standards that bring our brand to life: our logo variants, color system, typography, and art direction. If you would like to download this guide as a PDF, [click here](External_Superstate_Brand_Guidelines.pdf).
 
-**[Download all assets (ZIP)](https://github.com/superstateinc/brand/archive/refs/heads/main.zip)**
+**[⬇ Download all assets (ZIP)](https://github.com/superstateinc/brand/archive/refs/heads/main.zip)**
 
 ### Contents
 
