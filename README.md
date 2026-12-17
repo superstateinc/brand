@@ -89,10 +89,10 @@ Together, these colors create an ownable brand palette, based on a black and whi
 ## Primary Palette (Greyscale)
 
 <p>
-<img src="readme/swatches/dark-black.svg" alt="Dark Black swatch" width="64" height="38" align="middle"> &nbsp; Dark Black — #000000<br>
-<img src="readme/swatches/soft-black.svg" alt="Soft Black swatch" width="64" height="38" align="middle"> &nbsp; Soft Black — #1F1F1F<br>
-<img src="readme/swatches/light-grey.svg" alt="Light Grey swatch" width="64" height="38" align="middle"> &nbsp; Light Grey — #F3F1EE<br>
-<img src="readme/swatches/white.svg" alt="White swatch" width="64" height="38" align="middle"> &nbsp; White — #FFFFFF
+<img src="readme/swatches/dark-black.svg" alt="Dark Black swatch" width="64" height="38" align="absmiddle"> &nbsp; Dark Black — #000000<br>
+<img src="readme/swatches/soft-black.svg" alt="Soft Black swatch" width="64" height="38" align="absmiddle"> &nbsp; Soft Black — #1F1F1F<br>
+<img src="readme/swatches/light-grey.svg" alt="Light Grey swatch" width="64" height="38" align="absmiddle"> &nbsp; Light Grey — #F3F1EE<br>
+<img src="readme/swatches/white.svg" alt="White swatch" width="64" height="38" align="absmiddle"> &nbsp; White — #FFFFFF
 </p>
 
 <br>
@@ -102,11 +102,11 @@ Together, these colors create an ownable brand palette, based on a black and whi
 ### Gold
 
 <p>
-<img src="readme/swatches/very-dark-gold.svg" alt="Very Dark Gold swatch" width="64" height="38" align="middle"> &nbsp; Very Dark Gold — #484238<br>
-<img src="readme/swatches/dark-gold.svg" alt="Dark Gold swatch" width="64" height="38" align="middle"> &nbsp; Dark Gold — #6D5E46<br>
-<img src="readme/swatches/medium-gold.svg" alt="Medium Gold swatch" width="64" height="38" align="middle"> &nbsp; Medium Gold — #C2AA84<br>
-<img src="readme/swatches/light-gold.svg" alt="Light Gold swatch" width="64" height="38" align="middle"> &nbsp; Light Gold — #F5ECDA<br>
-<img src="readme/swatches/pale-gold.svg" alt="Pale Gold swatch" width="64" height="38" align="middle"> &nbsp; Pale Gold — #FFFAF1
+<img src="readme/swatches/very-dark-gold.svg" alt="Very Dark Gold swatch" width="64" height="38" align="absmiddle"> &nbsp; Very Dark Gold — #484238<br>
+<img src="readme/swatches/dark-gold.svg" alt="Dark Gold swatch" width="64" height="38" align="absmiddle"> &nbsp; Dark Gold — #6D5E46<br>
+<img src="readme/swatches/medium-gold.svg" alt="Medium Gold swatch" width="64" height="38" align="absmiddle"> &nbsp; Medium Gold — #C2AA84<br>
+<img src="readme/swatches/light-gold.svg" alt="Light Gold swatch" width="64" height="38" align="absmiddle"> &nbsp; Light Gold — #F5ECDA<br>
+<img src="readme/swatches/pale-gold.svg" alt="Pale Gold swatch" width="64" height="38" align="absmiddle"> &nbsp; Pale Gold — #FFFAF1
 </p>
 
 <br>
@@ -114,11 +114,11 @@ Together, these colors create an ownable brand palette, based on a black and whi
 ### Blue
 
 <p>
-<img src="readme/swatches/very-dark-blue.svg" alt="Very Dark Blue swatch" width="64" height="38" align="middle"> &nbsp; Very Dark Blue — #272D32<br>
-<img src="readme/swatches/dark-blue.svg" alt="Dark Blue swatch" width="64" height="38" align="middle"> &nbsp; Dark Blue — #263D4C<br>
-<img src="readme/swatches/medium-blue.svg" alt="Medium Blue swatch" width="64" height="38" align="middle"> &nbsp; Medium Blue — #8392A9<br>
-<img src="readme/swatches/light-blue.svg" alt="Light Blue swatch" width="64" height="38" align="middle"> &nbsp; Light Blue — #DFECFD<br>
-<img src="readme/swatches/pale-blue.svg" alt="Pale Blue swatch" width="64" height="38" align="middle"> &nbsp; Pale Blue — #EBF4FF
+<img src="readme/swatches/very-dark-blue.svg" alt="Very Dark Blue swatch" width="64" height="38" align="absmiddle"> &nbsp; Very Dark Blue — #272D32<br>
+<img src="readme/swatches/dark-blue.svg" alt="Dark Blue swatch" width="64" height="38" align="absmiddle"> &nbsp; Dark Blue — #263D4C<br>
+<img src="readme/swatches/medium-blue.svg" alt="Medium Blue swatch" width="64" height="38" align="absmiddle"> &nbsp; Medium Blue — #8392A9<br>
+<img src="readme/swatches/light-blue.svg" alt="Light Blue swatch" width="64" height="38" align="absmiddle"> &nbsp; Light Blue — #DFECFD<br>
+<img src="readme/swatches/pale-blue.svg" alt="Pale Blue swatch" width="64" height="38" align="absmiddle"> &nbsp; Pale Blue — #EBF4FF
 </p>
 
 <br>
@@ -126,11 +126,11 @@ Together, these colors create an ownable brand palette, based on a black and whi
 ### Green
 
 <p>
-<img src="readme/swatches/very-dark-green.svg" alt="Very Dark Green swatch" width="64" height="38" align="middle"> &nbsp; Very Dark Green — #282D24<br>
-<img src="readme/swatches/dark-green.svg" alt="Dark Green swatch" width="64" height="38" align="middle"> &nbsp; Dark Green — #4F5A48<br>
-<img src="readme/swatches/medium-green.svg" alt="Medium Green swatch" width="64" height="38" align="middle"> &nbsp; Medium Green — #A8BA9F<br>
-<img src="readme/swatches/light-green.svg" alt="Light Green swatch" width="64" height="38" align="middle"> &nbsp; Light Green — #DDE7D2<br>
-<img src="readme/swatches/pale-green.svg" alt="Pale Green swatch" width="64" height="38" align="middle"> &nbsp; Pale Green — #F4F9F2
+<img src="readme/swatches/very-dark-green.svg" alt="Very Dark Green swatch" width="64" height="38" align="absmiddle"> &nbsp; Very Dark Green — #282D24<br>
+<img src="readme/swatches/dark-green.svg" alt="Dark Green swatch" width="64" height="38" align="absmiddle"> &nbsp; Dark Green — #4F5A48<br>
+<img src="readme/swatches/medium-green.svg" alt="Medium Green swatch" width="64" height="38" align="absmiddle"> &nbsp; Medium Green — #A8BA9F<br>
+<img src="readme/swatches/light-green.svg" alt="Light Green swatch" width="64" height="38" align="absmiddle"> &nbsp; Light Green — #DDE7D2<br>
+<img src="readme/swatches/pale-green.svg" alt="Pale Green swatch" width="64" height="38" align="absmiddle"> &nbsp; Pale Green — #F4F9F2
 </p>
 
 <br>
@@ -138,11 +138,11 @@ Together, these colors create an ownable brand palette, based on a black and whi
 ### Purple
 
 <p>
-<img src="readme/swatches/very-dark-purple.svg" alt="Very Dark Purple swatch" width="64" height="38" align="middle"> &nbsp; Very Dark Purple — #272733<br>
-<img src="readme/swatches/dark-purple.svg" alt="Dark Purple swatch" width="64" height="38" align="middle"> &nbsp; Dark Purple — #404053<br>
-<img src="readme/swatches/medium-purple.svg" alt="Medium Purple swatch" width="64" height="38" align="middle"> &nbsp; Medium Purple — #707087<br>
-<img src="readme/swatches/light-purple.svg" alt="Light Purple swatch" width="64" height="38" align="middle"> &nbsp; Light Purple — #E5E5E5<br>
-<img src="readme/swatches/pale-purple.svg" alt="Pale Purple swatch" width="64" height="38" align="middle"> &nbsp; Pale Purple — #E5E5E5
+<img src="readme/swatches/very-dark-purple.svg" alt="Very Dark Purple swatch" width="64" height="38" align="absmiddle"> &nbsp; Very Dark Purple — #272733<br>
+<img src="readme/swatches/dark-purple.svg" alt="Dark Purple swatch" width="64" height="38" align="absmiddle"> &nbsp; Dark Purple — #404053<br>
+<img src="readme/swatches/medium-purple.svg" alt="Medium Purple swatch" width="64" height="38" align="absmiddle"> &nbsp; Medium Purple — #707087<br>
+<img src="readme/swatches/light-purple.svg" alt="Light Purple swatch" width="64" height="38" align="absmiddle"> &nbsp; Light Purple — #E5E5E5<br>
+<img src="readme/swatches/pale-purple.svg" alt="Pale Purple swatch" width="64" height="38" align="absmiddle"> &nbsp; Pale Purple — #E5E5E5
 </p>
 
 <br>
@@ -150,11 +150,11 @@ Together, these colors create an ownable brand palette, based on a black and whi
 ### Grey
 
 <p>
-<img src="readme/swatches/very-dark-grey.svg" alt="Very Dark Grey swatch" width="64" height="38" align="middle"> &nbsp; Very Dark Grey — #4F4F4F<br>
-<img src="readme/swatches/dark-grey.svg" alt="Dark Grey swatch" width="64" height="38" align="middle"> &nbsp; Dark Grey — #8A8A8A<br>
-<img src="readme/swatches/medium-grey.svg" alt="Medium Grey swatch" width="64" height="38" align="middle"> &nbsp; Medium Grey — #D7D7D7<br>
-<img src="readme/swatches/light-grey.svg" alt="Light Grey swatch" width="64" height="38" align="middle"> &nbsp; Light Grey — #F3F1EE<br>
-<img src="readme/swatches/pale-grey.svg" alt="Pale Grey swatch" width="64" height="38" align="middle"> &nbsp; Pale Grey — #FAFAF9
+<img src="readme/swatches/very-dark-grey.svg" alt="Very Dark Grey swatch" width="64" height="38" align="absmiddle"> &nbsp; Very Dark Grey — #4F4F4F<br>
+<img src="readme/swatches/dark-grey.svg" alt="Dark Grey swatch" width="64" height="38" align="absmiddle"> &nbsp; Dark Grey — #8A8A8A<br>
+<img src="readme/swatches/medium-grey.svg" alt="Medium Grey swatch" width="64" height="38" align="absmiddle"> &nbsp; Medium Grey — #D7D7D7<br>
+<img src="readme/swatches/light-grey.svg" alt="Light Grey swatch" width="64" height="38" align="absmiddle"> &nbsp; Light Grey — #F3F1EE<br>
+<img src="readme/swatches/pale-grey.svg" alt="Pale Grey swatch" width="64" height="38" align="absmiddle"> &nbsp; Pale Grey — #FAFAF9
 </p>
 
 <br>
