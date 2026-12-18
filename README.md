@@ -8,7 +8,7 @@ This guide defines the visual language principles that shape a clear and consist
 
 ### Table of Contents
 
-1. [Logo](#logo)
+1. [Logos and Icons](#logos-and-icons)
 2. [Colors](#colors)
 3. [Typeface](#typeface)
 4. [Illustrations](#illustrations)
@@ -16,7 +16,7 @@ This guide defines the visual language principles that shape a clear and consist
 
 <br>
 
-# Logo
+# Logos and Icons
 
 The Superstate logo represents a blockchain link and rotated S combined into one symbol. The logotype and icon can be used separately. If a composition is very busy or small, just our icon is preferred.
 
