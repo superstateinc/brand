@@ -144,4 +144,4 @@ Our signature illustration style communicates financial concepts through repetit
 
 ---
 
-<sub><sup>© 2027 Superstate, Inc. All rights reserved. All content and materials provided are the proprietary property of Superstate Inc. Superstate™ is a trademark of Superstate Inc. (application pending). Any use, reproduction, or distribution of materials requires prior written consent from Superstate.</sup></sub>
+<sub>© 2027 Superstate, Inc. All rights reserved. All content and materials provided are the proprietary property of Superstate Inc. Superstate™ is a trademark of Superstate Inc. (application pending). Any use, reproduction, or distribution of materials requires prior written consent from Superstate.</sub>
