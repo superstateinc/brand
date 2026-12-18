@@ -56,7 +56,7 @@ All external marketing materials (including copy, graphics, and design assets) m
 
 We use a medium blue x between two logos, or use two side by side grid segments. When possible, the baselines of the logos are aligned and they are optically adjusted to be equivalent in size.
 
-![](readme/partner-aave-horizon-preview.jpg)
+![Superstate and Aave Horizon with grid segments; Superstate × Kamino with a medium blue x](readme/partnerships.png)
 
 # Colors
 
