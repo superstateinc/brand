@@ -110,7 +110,7 @@ Together, these colors create an ownable brand palette. Gold or blue can be used
 
 ## Brand Typeface
 
-The Superstate brand typeface is Söhne by Klim Type Foundry, a sans serif. Söhne Mono is used as the secondary typeface for stats and quotes. Headlines and body text should be set in Söhne Buch. Bold instances should be set in Söhne Kraftig. Large stats and quotes should be set in Söhne Mono. In Google Docs, use Inter as the fallback typeface.
+The Superstate brand typeface is Söhne by Klim Type Foundry, a sans serif. Söhne Mono is used as the secondary typeface for stats and quotes. Headlines and body text should be set in Söhne Buch. Bold instances should be set in Söhne Kraftig. Large stats and quotes should be set in Söhne Mono. When Söhne is not available, use Inter as the fallback typeface.
 
 ![](readme/typefaces.png)
 
