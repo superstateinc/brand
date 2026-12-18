@@ -106,7 +106,16 @@ Headlines and body text should be set in Söhne Buch. Bold instances should be s
 
 Each style should be used considering a particular hierarchy. Here is an example type scale we use on our site to give an approximate sizing for other applications.
 
-![](readme/type-scale.png)
+| Style | Type Size | Line Height | Tracking |
+| :--- | :--- | :--- | :--- |
+| H1 | 60 pt | 110% | 0% |
+| H2 | 40 pt | 120% | 0% |
+| H3 | 30 pt | 120% | 0% |
+| H4 | 24 pt | 120% | 0% |
+| H5 | 20 pt | 130% | 0% |
+| Body Copy | 16 pt | 140% | 0% |
+| Mono Large Stat | 40 pt | 110% | 0% |
+| Mono Quote | 24 pt | 120% | 0% |
 
 # Illustrations
 
