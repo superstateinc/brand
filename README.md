@@ -20,8 +20,6 @@ This guide defines the visual language principles that shape a clear and consist
 
 The Superstate logo represents a blockchain link and rotated S combined into one symbol. The logotype and icon can be used separately. If a composition is very busy or small, just our icon is preferred.
 
-<br>
-
 ## Primary Logo
 
 Where there is room to use our full logo, we use it. The primary logo is available in both white and black. Do not make the icon a different color than the logotype.
