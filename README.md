@@ -8,15 +8,15 @@ This guide defines the visual language principles that shape a clear and consist
 
 ### Contents
 
-1. [Logos and Icons](#01-logos-and-icons)
-2. [Colors](#02-colors)
-3. [Typeface](#03-typeface)
-4. [Illustrations](#04-illustrations)
-5. [Headshots](#05-headshots)
+01\. [Logos and Icons](#01-logos-and-icons)<br>
+02\. [Colors](#02-colors)<br>
+03\. [Typeface](#03-typeface)<br>
+04\. [Illustrations](#04-illustrations)<br>
+05\. [Headshots](#05-headshots)
 
 <br>
 
-# 01 Logos and Icons
+# 01. Logos and Icons
 
 The Superstate logo represents a blockchain link and rotated S combined into one symbol. The logotype and icon can be used separately. If a composition is very busy or small, just our icon is preferred.
 
@@ -66,7 +66,7 @@ We use a medium blue x between two logos, or use two side by side grid segments.
 
 <br>
 
-# 02 Colors
+# 02. Colors
 
 ## Primary Palette
 
@@ -104,7 +104,7 @@ Together, these colors create an ownable brand palette. Gold or blue can be used
 
 <br>
 
-# 03 Typeface
+# 03. Typeface
 
 ## Brand Typeface
 
@@ -124,7 +124,7 @@ Each style should be used considering a particular hierarchy. Here is an example
 
 <br>
 
-# 04 Illustrations
+# 04. Illustrations
 
 Our signature illustration style communicates financial concepts through repetition and layering with rich texture and a deep palette.
 
@@ -132,7 +132,7 @@ Our signature illustration style communicates financial concepts through repetit
 
 <br>
 
-# 05 Headshots
+# 05. Headshots
 
 <img src="Superstate%20headshots/Robert_Leshner.jpg" alt="Robert Leshner" width="200"><img src="readme/spacer.svg" alt="" width="48"><img src="Superstate%20headshots/Jim_Hiltner.jpg" alt="Jim Hiltner" width="200"><br>
 <sub>Robert Leshner: <a href="Superstate%20headshots/Robert_Leshner.jpg?raw=true">JPG</a></sub><img src="readme/spacer.svg" alt="" width="131" height="1"><sub>Jim Hiltner: <a href="Superstate%20headshots/Jim_Hiltner.jpg?raw=true">JPG</a></sub>
