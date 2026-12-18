@@ -58,8 +58,6 @@ We use a medium blue x between two logos, or use two side by side grid segments.
 
 ![](readme/partner-aave-horizon-preview.jpg)
 
-![](readme/partner-kamino-preview.jpg)
-
 # Colors
 
 ## Primary Palette
