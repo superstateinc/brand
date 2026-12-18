@@ -104,7 +104,7 @@ Each style should be used considering a particular hierarchy. Here is an example
 
 | Style | H1 | H2 | H3 | H4 | H5 | Body Copy | Mono Large Stat | Mono Quote |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Type Size<br>Line Height<br>Tracking | 60 pt<br>110%<br>0% | 40 pt<br>120%<br>0% | 30 pt<br>120%<br>0% | 24 pt<br>120%<br>0% | 20 pt<br>130%<br>0% | 16 pt<br>140%<br>0% | 40 pt<br>110%<br>0% | 24 pt<br>120%<br>0% |
+| <sub>Type Size<br>Line Height<br>Tracking</sub> | <sub>60 pt<br>110%<br>0%</sub> | <sub>40 pt<br>120%<br>0%</sub> | <sub>30 pt<br>120%<br>0%</sub> | <sub>24 pt<br>120%<br>0%</sub> | <sub>20 pt<br>130%<br>0%</sub> | <sub>16 pt<br>140%<br>0%</sub> | <sub>40 pt<br>110%<br>0%</sub> | <sub>24 pt<br>120%<br>0%</sub> |
 
 # Illustrations
 
