@@ -100,10 +100,7 @@ The Superstate brand typeface is Söhne by Klim Type Foundry, a sans serif. Söh
 
 ![](readme/typefaces.png)
 
-- Headlines and body text should be set in Söhne Buch.
-- Bold instances should be set in Söhne Kraftig.
-- Large stats and quotes should be set in Söhne Mono.
-- In Google Docs, use Inter as the fallback typeface.
+Headlines and body text should be set in Söhne Buch. Bold instances should be set in Söhne Kraftig. Large stats and quotes should be set in Söhne Mono. In Google Docs, use Inter as the fallback typeface.
 
 ## Typeface Hierarchy
 
