@@ -1,0 +1,5 @@
+# Keep the generated ZIP focused on the original brand assets and guidelines PDF.
+/README.md export-ignore
+/readme export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
