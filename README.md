@@ -6,7 +6,7 @@ This guide defines the visual language principles that shape a clear and consist
 
 ![Superstate](readme/splash.jpg "Splash")
 
-### Table of Contents
+### Contents
 
 1. [Logos and Icons](#logos-and-icons)
 2. [Colors](#colors)
