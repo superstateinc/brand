@@ -22,8 +22,7 @@ The Superstate logo represents a blockchain link and rotated S combined into one
 
 Where there is room to use our full logo, we use it. The primary logo is available in both white and black. Do not make the icon a different color than the logotype.
 
-![](readme/primary-logo.svg)
-
+![](readme/primary-logo.svg)<br>
 <sub>Black: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.png?raw=true">PNG</a></sub>
 
 ## Clearspace
@@ -36,18 +35,15 @@ Clearspace is equal to the height of the S icon around all sides of our primary 
 
 You may choose to use our Superstate logotype on its own, especially if our icon is present nearby in the same layout.
 
-![](readme/logotype.svg)
-
+![](readme/logotype.svg)<br>
 <sub>Black: <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.png?raw=true">PNG</a></sub>
 
 ## Icon
 
 You may also choose to use our Superstate icon on its own, especially if the composition is busy or too small to carry our full logo.
 
-![](readme/icon.svg)
-
-<sub>S Icon — Black: <a href="Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true">PNG</a></sub>
-
+![](readme/icon.svg)<br>
+<sub>S Icon — Black: <a href="Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true">PNG</a></sub><br>
 <sub>Circle icon — Black: <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-white.png?raw=true">PNG</a></sub>
 
 ## Partnerships
