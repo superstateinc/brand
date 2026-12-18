@@ -96,26 +96,19 @@ Together, these colors create an ownable brand palette. Gold or blue can be used
 
 ## Brand Typeface
 
+Headlines and body text should be set in Söhne Buch. Bold instances should be set in Söhne Kraftig. Large stats and quotes should be set in Söhne Mono. In Google Docs, use Inter as the fallback typeface.
+
 The Superstate brand typeface is Söhne by Klim Type Foundry, a sans serif. Söhne Mono is used as the secondary typeface for stats and quotes.
 
 ![](readme/typefaces.png)
-
-Headlines and body text should be set in Söhne Buch. Bold instances should be set in Söhne Kraftig. Large stats and quotes should be set in Söhne Mono. In Google Docs, use Inter as the fallback typeface.
 
 ## Typeface Hierarchy
 
 Each style should be used considering a particular hierarchy. Here is an example type scale we use on our site to give an approximate sizing for other applications.
 
-| Style | Type Size | Line Height | Tracking |
-| :--- | :--- | :--- | :--- |
-| H1 | 60 pt | 110% | 0% |
-| H2 | 40 pt | 120% | 0% |
-| H3 | 30 pt | 120% | 0% |
-| H4 | 24 pt | 120% | 0% |
-| H5 | 20 pt | 130% | 0% |
-| Body Copy | 16 pt | 140% | 0% |
-| Mono Large Stat | 40 pt | 110% | 0% |
-| Mono Quote | 24 pt | 120% | 0% |
+| Style | H1 | H2 | H3 | H4 | H5 | Body Copy | Mono Large Stat | Mono Quote |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Type Size<br>Line Height<br>Tracking | 60 pt<br>110%<br>0% | 40 pt<br>120%<br>0% | 30 pt<br>120%<br>0% | 24 pt<br>120%<br>0% | 20 pt<br>130%<br>0% | 16 pt<br>140%<br>0% | 40 pt<br>110%<br>0% | 24 pt<br>120%<br>0% |
 
 # Illustrations
 
