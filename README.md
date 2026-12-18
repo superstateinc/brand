@@ -117,15 +117,7 @@ Each style should be used considering a particular hierarchy. Here is an example
 
 Our signature illustration style communicates financial concepts through repetition and layering with rich texture and a deep palette.
 
-<p>
-<img src="readme/reshaping-capital-markets-preview.jpg" alt="Reshaping Capital Markets" width="49%">
-<img src="readme/fundos-preview.jpg" alt="FundOS" width="49%">
-</p>
-
-<p>
-<img src="readme/bar-chart-preview.jpg" alt="Bar Chart" width="49%">
-<img src="readme/integrations-preview.jpg" alt="Integrations" width="49%">
-</p>
+![Reshaping Capital Markets, FundOS, Bar Chart and Integrations illustrations](readme/illustrations.png)
 
 # Headshots
 
