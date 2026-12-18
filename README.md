@@ -2,7 +2,7 @@
 
 This guide defines the visual language principles that shape a clear and consistent brand experience for Superstate. Here, we lay out the essential design standards that bring our brand to life: our logo variants, color system, typography, and art direction.
 
-Download: [All assets (ZIP)](https://github.com/superstateinc/brand/archive/refs/heads/main.zip) · [Brand guidelines (PDF)](External_Superstate_Brand_Guidelines.pdf)
+<sub>Download: [All assets (ZIP)](https://github.com/superstateinc/brand/archive/refs/heads/main.zip) · [Brand guidelines (PDF)](External_Superstate_Brand_Guidelines.pdf)</sub>
 
 ![Superstate](readme/splash.jpg "Splash")
 
@@ -24,7 +24,7 @@ Where there is room to use our full logo, we use it. The primary logo is availab
 
 ![](readme/primary-logo.svg)
 
-Black: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.png?raw=true">PNG</a>
+<sub>Black: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-primary-logo-white.png?raw=true">PNG</a></sub>
 
 ## Clearspace
 
@@ -38,7 +38,7 @@ You may choose to use our Superstate logotype on its own, especially if our icon
 
 ![](readme/logotype.svg)
 
-Black: <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.png?raw=true">PNG</a>
+<sub>Black: <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-logotype-white.png?raw=true">PNG</a></sub>
 
 ## Icon
 
@@ -46,9 +46,9 @@ You may also choose to use our Superstate icon on its own, especially if the com
 
 ![](readme/icon.svg)
 
-Black: <a href="Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true">PNG</a>
+<sub>Black: <a href="Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true">PNG</a></sub>
 
-Circle icon — Black: <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-white.png?raw=true">PNG</a>
+<sub>Circle icon — Black: <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-white.png?raw=true">PNG</a></sub>
 
 ## Partnerships
 
@@ -120,8 +120,8 @@ Our signature illustration style communicates financial concepts through repetit
 
 <table>
 <tr>
-<td align="center"><img src="Superstate%20headshots/Robert_Leshner.jpg" alt="Robert Leshner" width="200"><br>Robert Leshner<br><a href="Superstate%20headshots/Robert_Leshner.jpg?raw=true">JPG</a></td>
-<td align="center"><img src="Superstate%20headshots/Jim_Hiltner.jpg" alt="Jim Hiltner" width="200"><br>Jim Hiltner<br><a href="Superstate%20headshots/Jim_Hiltner.jpg?raw=true">JPG</a></td>
+<td align="center"><img src="Superstate%20headshots/Robert_Leshner.jpg" alt="Robert Leshner" width="200"><br>Robert Leshner<br><sub><a href="Superstate%20headshots/Robert_Leshner.jpg?raw=true">JPG</a></sub></td>
+<td align="center"><img src="Superstate%20headshots/Jim_Hiltner.jpg" alt="Jim Hiltner" width="200"><br>Jim Hiltner<br><sub><a href="Superstate%20headshots/Jim_Hiltner.jpg?raw=true">JPG</a></sub></td>
 </tr>
 </table>
 
