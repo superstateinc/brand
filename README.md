@@ -120,8 +120,8 @@ Our signature illustration style communicates financial concepts through repetit
 
 <table>
 <tr>
-<td align="center"><img src="Superstate%20headshots/Robert_Leshner.jpg" alt="Robert Leshner" width="200"><br>Robert Leshner<br><a href="Superstate%20headshots/Robert_Leshner.jpg?raw=true">Download JPG</a></td>
-<td align="center"><img src="Superstate%20headshots/Jim_Hiltner.jpg" alt="Jim Hiltner" width="200"><br>Jim Hiltner<br><a href="Superstate%20headshots/Jim_Hiltner.jpg?raw=true">Download JPG</a></td>
+<td align="center"><img src="Superstate%20headshots/Robert_Leshner.jpg" alt="Robert Leshner" width="200"><br>Robert Leshner<br><a href="Superstate%20headshots/Robert_Leshner.jpg?raw=true">JPG</a></td>
+<td align="center"><img src="Superstate%20headshots/Jim_Hiltner.jpg" alt="Jim Hiltner" width="200"><br>Jim Hiltner<br><a href="Superstate%20headshots/Jim_Hiltner.jpg?raw=true">JPG</a></td>
 </tr>
 </table>
 
