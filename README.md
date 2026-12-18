@@ -46,7 +46,7 @@ You may also choose to use our Superstate icon on its own, especially if the com
 
 ![](readme/icon.svg)
 
-<sub>Icon — Black: <a href="Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true">PNG</a></sub>
+<sub>S Icon — Black: <a href="Superstate%20logos%20and%20icons/superstate-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-icon-white.png?raw=true">PNG</a></sub>
 
 <sub>Circle icon — Black: <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-black.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-black.png?raw=true">PNG</a> &nbsp;|&nbsp; White: <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-white.svg?raw=true">SVG</a> · <a href="Superstate%20logos%20and%20icons/superstate-circle-icon-white.png?raw=true">PNG</a></sub>
 
