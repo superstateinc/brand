@@ -136,12 +136,9 @@ Our signature illustration style communicates financial concepts through repetit
 
 # Headshots
 
-<img src="Superstate%20headshots/Robert_Leshner.jpg" alt="Robert Leshner" width="200"><br>
-<sub>Robert Leshner: <a href="Superstate%20headshots/Robert_Leshner.jpg?raw=true">JPG</a></sub>
+<img src="Superstate%20headshots/Robert_Leshner.jpg" alt="Robert Leshner" width="200"><img src="readme/spacer.svg" alt="" width="48"><img src="Superstate%20headshots/Jim_Hiltner.jpg" alt="Jim Hiltner" width="200"><br>
+<sub>Robert Leshner: <a href="Superstate%20headshots/Robert_Leshner.jpg?raw=true">JPG</a> &nbsp;|&nbsp; Jim Hiltner: <a href="Superstate%20headshots/Jim_Hiltner.jpg?raw=true">JPG</a></sub>
 
-<img src="Superstate%20headshots/Jim_Hiltner.jpg" alt="Jim Hiltner" width="200"><br>
-<sub>Jim Hiltner: <a href="Superstate%20headshots/Jim_Hiltner.jpg?raw=true">JPG</a></sub>
-
----
+<img src="readme/divider.svg" alt="" width="100%" height="1">
 
 <sub>© 2027 Superstate, Inc. All rights reserved. All content and materials provided are the proprietary property of Superstate Inc. Superstate™ is a trademark of Superstate Inc. (application pending). Any use, reproduction, or distribution of materials requires prior written consent from Superstate.</sub>
